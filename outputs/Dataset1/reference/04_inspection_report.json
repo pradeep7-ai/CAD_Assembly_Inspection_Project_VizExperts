@@ -1,0 +1,71 @@
+{
+  "dataset": "Dataset1",
+  "image": "reference",
+  "description": "Front face: five large fastener positions",
+  "json_mask_key": "Mask_00_00.bmp",
+  "total_parts_in_json": 32,
+  "automatically_screened_instances": 5,
+  "present": 5,
+  "not_detected": 0,
+  "present_review": 0,
+  "not_assessed": 27,
+  "method": "Mask-centroid local grayscale texture standard deviation + Canny edge fraction; dataset/view-specific thresholds",
+  "warning": "Prototype only. It screens selected visible fastener positions and does not certify all 32 parts. Confirm results visually; hidden/occluded parts are not assessed.",
+  "components": [
+    {
+      "stencil_value": 22,
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "status": "PRESENT",
+      "center_x": 1359,
+      "center_y": 997,
+      "gray_std": 31.345,
+      "edge_fraction": 0.1105,
+      "gray_mean": 99.111,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 23,
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "status": "PRESENT",
+      "center_x": 1102,
+      "center_y": 794,
+      "gray_std": 30.213,
+      "edge_fraction": 0.1257,
+      "gray_mean": 110.05,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 24,
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "status": "PRESENT",
+      "center_x": 1425,
+      "center_y": 521,
+      "gray_std": 33.165,
+      "edge_fraction": 0.1217,
+      "gray_mean": 115.445,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 25,
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "status": "PRESENT",
+      "center_x": 785,
+      "center_y": 543,
+      "gray_std": 26.128,
+      "edge_fraction": 0.0885,
+      "gray_mean": 103.477,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 26,
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "status": "PRESENT",
+      "center_x": 830,
+      "center_y": 1022,
+      "gray_std": 22.067,
+      "edge_fraction": 0.1099,
+      "gray_mean": 104.16,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    }
+  ]
+}

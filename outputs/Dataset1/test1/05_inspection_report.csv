@@ -1,0 +1,6 @@
+stencil_value,component_name,status,center_x,center_y,gray_std,edge_fraction,gray_mean,reason
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,1359,997,31.293,0.1075,99.174,Local texture/edge response is consistent with a visible fastener
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,1102,794,30.202,0.1256,110.043,Local texture/edge response is consistent with a visible fastener
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,NOT_DETECTED,1425,521,0.597,0.001,85.039,Low local texture/edge response at expected fastener position
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,785,543,26.128,0.0885,103.477,Local texture/edge response is consistent with a visible fastener
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,830,1022,22.085,0.1092,104.202,Local texture/edge response is consistent with a visible fastener

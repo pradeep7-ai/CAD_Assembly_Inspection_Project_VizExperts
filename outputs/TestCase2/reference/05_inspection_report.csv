@@ -1,0 +1,5 @@
+stencil_value,component_name,status,center_x,center_y,gray_std,edge_fraction,gray_mean,reason
+28,Bolts_M8_4,PRESENT,802,871,33.12,0.1001,118.262,Local texture/edge response is consistent with a visible fastener
+29,Bolts_M8_3,PRESENT,1276,865,32.354,0.1057,108.104,Local texture/edge response is consistent with a visible fastener
+30,Bolts_M8_2,NOT_DETECTED,799,507,9.002,0.0456,109.592,Low local texture/edge response at expected fastener position
+31,Bolts_M8_1,NOT_DETECTED,1290,511,11.846,0.0388,101.345,Low local texture/edge response at expected fastener position

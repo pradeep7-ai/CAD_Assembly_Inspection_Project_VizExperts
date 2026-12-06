@@ -1,0 +1,60 @@
+{
+  "dataset": "TestCase2",
+  "image": "reference",
+  "description": "Rear plate: four M8 bolt positions",
+  "json_mask_key": "0000_00.bmp",
+  "total_parts_in_json": 32,
+  "automatically_screened_instances": 4,
+  "present": 2,
+  "not_detected": 2,
+  "present_review": 0,
+  "not_assessed": 28,
+  "method": "Mask-centroid local grayscale texture standard deviation + Canny edge fraction; dataset/view-specific thresholds",
+  "warning": "Prototype only. It screens selected visible fastener positions and does not certify all 32 parts. Confirm results visually; hidden/occluded parts are not assessed.",
+  "components": [
+    {
+      "stencil_value": 28,
+      "component_name": "Bolts_M8_4",
+      "status": "PRESENT",
+      "center_x": 802,
+      "center_y": 871,
+      "gray_std": 33.12,
+      "edge_fraction": 0.1001,
+      "gray_mean": 118.262,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 29,
+      "component_name": "Bolts_M8_3",
+      "status": "PRESENT",
+      "center_x": 1276,
+      "center_y": 865,
+      "gray_std": 32.354,
+      "edge_fraction": 0.1057,
+      "gray_mean": 108.104,
+      "reason": "Local texture/edge response is consistent with a visible fastener"
+    },
+    {
+      "stencil_value": 30,
+      "component_name": "Bolts_M8_2",
+      "status": "NOT_DETECTED",
+      "center_x": 799,
+      "center_y": 507,
+      "gray_std": 9.002,
+      "edge_fraction": 0.0456,
+      "gray_mean": 109.592,
+      "reason": "Low local texture/edge response at expected fastener position"
+    },
+    {
+      "stencil_value": 31,
+      "component_name": "Bolts_M8_1",
+      "status": "NOT_DETECTED",
+      "center_x": 1290,
+      "center_y": 511,
+      "gray_std": 11.846,
+      "edge_fraction": 0.0388,
+      "gray_mean": 101.345,
+      "reason": "Low local texture/edge response at expected fastener position"
+    }
+  ]
+}
